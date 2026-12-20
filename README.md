@@ -1,4 +1,4 @@
-## Selected work
+## About Me
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 </div>
 
-## The idea behind the work
+## Study
 
 > I am Arham Hassan currently pursuing B.Tech in specialization with Data Science and AI at Integral University Lucknow.
 
@@ -19,7 +19,7 @@
 
 *Small, useful work over vague claims.*
 
-## Case studies
+## Repository
 
 <table>
 <tr><td width="32%"><b><a href="https://github.com/Arham-15/traffic-prediction-system">traffic-prediction-system</a></b></td><td>AI-powered traffic prediction system developed collaboratively to analyze traffic patterns and predict future traffic conditions using data science and machine learning.<br/><sub>Jupyter Notebook · 0 stars</sub></td></tr>
