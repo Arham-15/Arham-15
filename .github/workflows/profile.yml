@@ -1,0 +1,32 @@
+name: Refresh public profile
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'Arham-15/Arham-15' && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test rendering and failure handling
+        run: python3 -B -m unittest discover -s scripts
+      - name: Refresh public data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/refresh.py
+      - name: Publish changed files
+        run: |
+          git add -A -- README.md assets
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public projects and activity"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+

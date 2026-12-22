@@ -1,43 +1,65 @@
-## About Me
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.svg">
+  <img width="100%" src="assets/hero.svg" alt="Arham Hassan, Lucknow, India. Exploring data science, AI, machine learning, deep learning, generative AI, computer vision, cloud computing and AI engineering.">
+</picture>
 
-<div align="center">
+[Portfolio](https://my-portfolio-s1o9.vercel.app/)　·　[LinkedIn](https://www.linkedin.com/in/arham-hassan-13579a401)　·　[Email](mailto:arhamhasan760@gmail.com)　·　[GitHub](https://github.com/Arham-15)
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arham-15"><img src="https://www.gitskins.com/api/section/hero?username=arham-15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F266263395%3Fu%3D858fbc49f7bd0399f58ede8ea939d542f07d40fe%26v%3D4" alt="arham-15 hero visual" /></a>
-</p>
+## About me
 
-<p><b>Freelance developer or consultant</b></p>
+I’m Arham, a B.Tech student in Computer Science and Engineering at **Integral University** in Lucknow, India. I specialize in Data Science and Artificial Intelligence and expect to graduate in **2029**.
 
-</div>
+I like working on questions I can check against real data. How busy will a road be next hour? What can a driver see through fog? I led the machine learning work on IntelliTraffic and helped build FogWatch Replay so people could compare the original footage with the enhanced video.
 
-## Study
+I’m looking for internships in **data science and applied AI engineering**, especially roles where I can learn how teams deploy and monitor models in the cloud.
 
-> I am Arham Hassan currently pursuing B.Tech in specialization with Data Science and AI at Integral University Lucknow.
+## Selected projects
 
-- 🌐 [Website](https://my-portfolio-s1o9.vercel.app/)
-- 👥 **0** followers · **0** following
+<!-- profile:start -->
 
-*Small, useful work over vague claims.*
+<a href="https://github.com/Arham-15/Financial_chatbot"><img width="100%" src="assets/project-0.svg" alt="Financial chatbot — Ask a question about a CSV. Groq interprets it, pandas computes the answer and Plotly charts the result. Python    ·    0 stars    ·    0 forks    ·    Updated 2026-09-22"></a>
 
-## Repository
+<a href="https://github.com/Arham-15/traffic-prediction-system"><img width="100%" src="assets/project-1.svg" alt="IntelliTraffic — Forecast hourly traffic at California sensors with LightGBM, weather data and PeMS history. Jupyter Notebook    ·    0 stars    ·    0 forks    ·    Updated 2026-11-03"></a>
 
-<table>
-<tr><td width="32%"><b><a href="https://github.com/Arham-15/traffic-prediction-system">traffic-prediction-system</a></b></td><td>AI-powered traffic prediction system developed collaboratively to analyze traffic patterns and predict future traffic conditions using data science and machine learning.<br/><sub>Jupyter Notebook · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Arham-15/Student-Performance-Prediction">Student-Performance-Prediction</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Python · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Arham-15/student-performance-analysis">student-performance-analysis</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Python · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Arham-15/sales-dashboard-powerbi">sales-dashboard-powerbi</a></b></td><td>It is my first Power BI project . I have taken raw data from Kaggle and further I have filtered it and made a decent dashbaord <br/><sub>open source · 0 stars</sub></td></tr>
-</table>
+<details><summary>traffic-prediction-system · Repository description</summary><p>AI-powered traffic prediction system developed collaboratively to analyze traffic patterns and predict future traffic conditions using data science and machine learning.</p></details>
 
-## Creative toolkit
+<a href="https://github.com/Arham-15/ai-financial-report-analyze"><img width="100%" src="assets/project-2.svg" alt="Financial report analyzer — Extract metrics from SEC filings, compare companies and export the analysis to Excel. Python    ·    0 stars    ·    0 forks    ·    Updated 2026-06-16"></a>
 
-`Jupyter Notebook` ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) `PLpgSQL` `Dockerfile`
+<details><summary>ai-financial-report-analyze · Repository description</summary><p>Automated financial analysis tool using Python and AI for SEC 10-K filings</p></details>
 
-## Make something memorable
+<a href="https://github.com/Arham-15/FogWatch-Replay"><img width="100%" src="assets/project-3.svg" alt="FogWatch Replay — Compare foggy road footage with an enhanced replay and inspect vehicle tracks frame by frame. HTML    ·    0 stars    ·    0 forks    ·    Updated 2026-12-18"></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=arham-15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F266263395%3Fu%3D858fbc49f7bd0399f58ede8ea939d542f07d40fe%26v%3D4" alt="arham-15 social visual" />
-</p>
+<details><summary>FogWatch-Replay · Repository description</summary><p>A road fog detection prototype for AWS Winter Hacks 2026. It analyzes recorded road footage to estimate visibility and displays alerts as fog thickens.</p></details>
 
-<a href="https://github.com/arham-15">GitHub</a> · <a href="https://my-portfolio-s1o9.vercel.app/">Website</a>
+<a href="https://github.com/Arham-15/Arham-15.github.io"><img width="100%" src="assets/project-4.svg" alt="Arham-15.github.io — Explore the repository on GitHub. Language unreported    ·    0 stars    ·    0 forks    ·    Updated 2026-12-20"></a>
 
-<p align="center"><sub>Arham Hassan · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arham-15">GitSkins</a></sub></p>
+<a href="https://github.com/Arham-15/Cluster-Matrix"><img width="100%" src="assets/project-5.svg" alt="Cluster Matrix — Group e-commerce customers by purchasing behaviour with K-means clustering. Python    ·    0 stars    ·    0 forks    ·    Updated 2026-11-09"></a>
+
+<details><summary>Cluster-Matrix · Repository description</summary><p>E-Commerce Customer Intelligence &amp; Behavioural Segmentation using K-Means</p></details>
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-still.svg">
+  <img width="100%" src="assets/activity.svg" alt="Public repos 17 · Stars earned 0 · Followers 0 · Contributions 199 · Commits 153 · Pull requests 27 · PR reviews 1 · Current streak 1d · Best streak 6d · Last 30 days 41">
+</picture>
+
+<details><summary>Activity in text</summary><p>Public repos 17 · Stars earned 0 · Followers 0 · Contributions 199 · Commits 153 · Pull requests 27 · PR reviews 1 · Current streak 1d · Best streak 6d · Last 30 days 41</p><p>Primary languages outside this profile · Python (10) · HTML (1) · JavaScript (1) · TypeScript (1)</p></details>
+
+Public repositories, stars and followers are account totals. Streaks cover the displayed calendar. Commits and pull requests come from public search. Reviews count submitted reviews on those public results.
+
+<!-- profile:end -->
+
+## Tools I’ve used
+
+| | Area | Technologies |
+|---|---|---|
+| ![](assets/code.svg) | Programming languages | Python, JavaScript, TypeScript |
+| ![](assets/data.svg) | Data science and analytics | NumPy, pandas, Matplotlib, Plotly, Power BI |
+| ![](assets/model.svg) | Machine learning and AI | LightGBM, K-means, Groq API |
+| ![](assets/vision.svg) | Computer vision | OpenCV, YOLO11n, ByteTrack |
+| ![](assets/api.svg) | Backend development | FastAPI, Uvicorn, Streamlit |
+| ![](assets/cloud.svg) | Cloud and DevOps | Docker, AWS S3 integration, Vercel |
+| ![](assets/tools.svg) | Development tools | Git, GitHub, Jupyter |
+| ![](assets/study.svg) | **Currently learning** | PyTorch, Transformers, Hugging Face, RAG, generative AI, MLOps |
+
