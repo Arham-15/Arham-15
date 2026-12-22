@@ -13,6 +13,8 @@ python -B scripts/art.py
 
 The second command regenerates the SVG hero, still frame and icons. The animated SVG uses native SVG animation. Reduced-motion sources and accessible text are included. An unsupported animation leaves the base artwork visible.
 
+For a portable animation, install Pillow and resvg-py in a local Python environment and run `python scripts/preview_gif.py hero.gif`. This optional export uses 200 frames and a 16-second loop. The scheduled workflow never installs rendering dependencies.
+
 With a GitHub token in the environment, run `python -B scripts/refresh.py`. Use the Actions token for publication. A personal token with private access can change the contribution totals you see locally. Never commit credentials.
 
 ## Refresh behaviour
