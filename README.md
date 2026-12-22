@@ -41,10 +41,10 @@ I’m looking for internships in **data science and applied AI engineering**, es
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-still.svg">
-  <img width="100%" src="assets/activity.svg" alt="Public repos 17 · Stars earned 0 · Followers 0 · Contributions 203 · Commits 159 · Pull requests 25 · PR reviews 1 · Current streak 1d · Best streak 6d · Last 30 days 45">
+  <img width="100%" src="assets/activity.svg" alt="Public repos 17 · Stars earned 0 · Followers 0 · Contributions 204 · Commits 160 · Pull requests 25 · PR reviews 1 · Current streak 1d · Best streak 6d · Last 30 days 46">
 </picture>
 
-<details><summary>Activity in text</summary><p>Public repos 17 · Stars earned 0 · Followers 0 · Contributions 203 · Commits 159 · Pull requests 25 · PR reviews 1 · Current streak 1d · Best streak 6d · Last 30 days 45</p><p>Primary languages outside this profile · Python (10) · HTML (1) · JavaScript (1) · TypeScript (1)</p></details>
+<details><summary>Activity in text</summary><p>Public repos 17 · Stars earned 0 · Followers 0 · Contributions 204 · Commits 160 · Pull requests 25 · PR reviews 1 · Current streak 1d · Best streak 6d · Last 30 days 46</p><p>Primary languages outside this profile · Python (10) · HTML (1) · JavaScript (1) · TypeScript (1)</p></details>
 
 Public repositories, stars and followers are account totals. Streaks cover the displayed calendar. Commit, pull request and review counts cover the GitHub contribution year.
 
