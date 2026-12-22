@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.svg">
-  <img width="100%" src="assets/hero.svg" alt="Arham Hassan, Lucknow, India. Exploring data science, AI, machine learning, deep learning, generative AI, computer vision, cloud computing and AI engineering.">
+  <img width="100%" src="assets/hero.svg" alt="Arham Hassan, Lucknow, India. Exploring data science, AI, machine learning, deep learning, generative AI, computer vision and AI engineering.">
 </picture>
 
 [Portfolio](https://my-portfolio-s1o9.vercel.app/)　·　[LinkedIn](https://www.linkedin.com/in/arham-hassan-13579a401)　·　[Email](mailto:arhamhasan760@gmail.com)　·　[GitHub](https://github.com/Arham-15)
